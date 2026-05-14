@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini Termo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>TERMO</h1>
+
+        <h2 id="nivelTexto">
+            Nível 1 • 5 letras
+        </h2>
+
+        <!-- TABULEIRO -->
+        <div id="tabuleiro" class="tabuleiro"></div>
+
+        <!-- INPUT -->
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="inputPalavra"
+                maxlength="9"
+                placeholder="Digite 5 letras"
+            >
+
+            <button id="btnEnviar">
+                Enviar
+            </button>
+
+        </div>
+
+        <!-- MENSAGEM -->
+        <h2 id="mensagem"></h2>
+
+        <!-- REINICIAR -->
+        <button
+            id="btnReiniciar"
+            onclick="reiniciarJogo()"
+        >
+            Jogar Novamente
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
